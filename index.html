@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Project</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Quick Quiz</h1>
+
+    <!-- Quiz Section -->
+    <section id="quiz" style="display:none;">
+      <div id="qno"></div>
+      <div id="question"></div>
+      <div id="options"></div>
+      <div id="feedback"></div>
+      <div id="score"></div>
+      <button id="next">Next</button>
+      <button id="quit">Quit</button>
+    </section>
+
+    <!-- Result Section -->
+    <section id="result" style="display:none;">
+      <div id="final-score"></div>
+      <div id="best-score"></div>
+      <div id="restart-section">
+        <button id="play-again">Play Again</button>
+      </div>
+      <div id="quit-section">
+        <button onclick="window.close()">Close</button>
+      </div>
+    </section>
+
+    <!-- Start Button -->
+    <button id="start">Start Quiz</button>
+  </main>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+</html>
